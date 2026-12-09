@@ -1,6 +1,6 @@
 module github.com/hierarchy40/fga-migrator
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/kelseyhightower/envconfig v1.4.0
